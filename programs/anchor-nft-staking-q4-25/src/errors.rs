@@ -20,4 +20,8 @@ pub enum StakeError {
     AssetAlreadyInitialized,
     #[msg("Not Owner")]
     NotOwner,
+    #[msg("Arithmetic operation overflow")]
+    ArithmeticOverflow,
+    #[msg("No Points to claim")]
+    NoPointsToClaim,
 }
